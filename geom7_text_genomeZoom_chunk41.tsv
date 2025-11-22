@@ -1,0 +1,27 @@
+group	label	showSelected1
+1	Cluster 31: 1519/4098 pixels shown, logFC -2.1 to 2.4, log10(p) 0.0 to 4.3	31
+1	Cluster 221: 457/632 pixels shown, logFC -1.5 to 0.9, log10(p) 0.0 to 2.9	221
+1	Cluster 243: 25/91 pixels shown, logFC -1.6 to 2.3, log10(p) 0.0 to 1.4	243
+1	Cluster 250: 6/6 pixels shown, logFC -3.1 to -0.7, log10(p) 0.2 to 1.6	250
+1	Cluster 307: 5/5 pixels shown, logFC -0.2 to 2.1, log10(p) 0.1 to 0.9	307
+1	Cluster 419: 74/74 pixels shown, logFC -1.9 to 1.2, log10(p) 0.0 to 1.7	419
+1	Cluster 613: 7/7 pixels shown, logFC -2.6 to -0.8, log10(p) 0.5 to 1.4	613
+1	Cluster 725: 98/330 pixels shown, logFC -1.1 to 0.8, log10(p) 0.0 to 2.2	725
+1	Cluster 792: 2/11 pixels shown, logFC -2.2 to -0.4, log10(p) 0.4 to 2.2	792
+1	Cluster 848: 4/57 pixels shown, logFC -0.8 to 0.9, log10(p) 0.0 to 1.8	848
+1	Cluster 878: 101/2543 pixels shown, logFC -1.5 to 1.6, log10(p) 0.0 to 6.4	878
+1	Cluster 879: 85/1432 pixels shown, logFC -2.4 to 1.6, log10(p) 0.0 to 3.8	879
+1	Cluster 895: 1/1 pixels shown, logFC -3.5 to -3.5, log10(p) 1.3 to 1.3	895
+1	Cluster 961: 6/6 pixels shown, logFC 0.5 to 2.8, log10(p) 0.2 to 1.1	961
+1	Cluster 1078: 12/12 pixels shown, logFC -1.9 to -0.7, log10(p) 0.5 to 1.8	1078
+1	Cluster 1098: 1/1 pixels shown, logFC 3.0 to 3.0, log10(p) 2.1 to 2.1	1098
+1	Cluster 1180: 22/22 pixels shown, logFC -0.6 to 1.2, log10(p) 0.0 to 0.7	1180
+1	Cluster 1308: 4/4 pixels shown, logFC -2.1 to -0.6, log10(p) 0.5 to 1.3	1308
+1	Cluster 1712: 6/8 pixels shown, logFC 0.7 to 2.1, log10(p) 0.4 to 2.6	1712
+1	Cluster 1959: 1/1 pixels shown, logFC -3.5 to -3.5, log10(p) 1.2 to 1.2	1959
+1	Cluster 1960: 1/1 pixels shown, logFC -3.5 to -3.5, log10(p) 1.3 to 1.3	1960
+1	Cluster 2046: 2/2 pixels shown, logFC -2.7 to -2.1, log10(p) 1.4 to 1.7	2046
+1	Cluster 2124: 1/1 pixels shown, logFC -4.8 to -4.8, log10(p) 2.9 to 2.9	2124
+1	Cluster 2594: 8/8 pixels shown, logFC 0.8 to 2.2, log10(p) 0.4 to 1.6	2594
+1	Cluster 2893: 1/1 pixels shown, logFC 2.7 to 2.7, log10(p) 1.6 to 1.6	2893
+1	Cluster 2958: 1/1 pixels shown, logFC 2.8 to 2.8, log10(p) 0.8 to 0.8	2958
